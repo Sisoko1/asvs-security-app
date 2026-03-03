@@ -1,4 +1,4 @@
 export const environment = {
   production: false,
-  geminiApiKey: 'AIzaSyCVoruyEKqOspKAQVogQEPE6YfYEfi70Ao',
+  geminiApiKey: 'YOUR_GEMINI_API_KEY_HERE',
 };
